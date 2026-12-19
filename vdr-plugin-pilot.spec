@@ -3,7 +3,7 @@
 Summary:	VDR plugin: A zapping co-pilot
 Name:		vdr-plugin-%plugin
 Version:	0.0.9
-Release:	19
+Release:	20
 Group:		Video
 License:	GPL
 URL:		https://famillejacques.free.fr/vdr/pilot/
@@ -20,9 +20,9 @@ the EPG information.
 
 %prep
 %setup -q -n %plugin-%{version}
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
 %vdr_plugin_prep
 
 %build
